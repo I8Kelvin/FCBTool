@@ -1,15 +1,18 @@
-# FCBTool
+# NEWS!
+Unfortunately, due to CIA.gov shutting down their world factbook page, this program no longer works as programmed. Sorry 
+
+## FCBTool
 FCBTool is a program written to complete country pages.
 It is written in java only, and works only on windows  
 This program is a proof of concept that this assignment was busy work with no real use for our time, but still don't use it to do your country pages
 
 
-# Running FCBTool
+## Running FCBTool
 To run FCBTool you must have java installed and an internet connection that does not block the website "cia.gov"  
 To Compile FCBTool run the file "BuildJar.bat" and it will compile a Portable jar for you to use  
 to run FCBTool, run the file "Manualmode.bat" to run
 
-# FCBTool Interface options
+## FCBTool Interface options
 Option 1 is to change the font that is written on the pages. you have to enter the name of the font with correct capitolization or it will not use the correct font.
 
 Option 2 toggles the removal of html files after the pages are built so that the directory is not cluttered with waste
