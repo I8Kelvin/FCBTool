@@ -1,4 +1,4 @@
-# NEWS!
+# NEWS
 Unfortunately, due to CIA.gov shutting down their world factbook page, this program no longer works as programmed. Sorry 
 
 ## FCBTool
